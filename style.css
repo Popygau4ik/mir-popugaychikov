@@ -71,3 +71,13 @@ a:focus-visible{outline:3px solid #8bb85e;outline-offset:3px;border-radius:8px}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* Карточка ежедневного факта */
+.fact-of-day{display:flex;align-items:center;gap:20px;padding:22px 26px;margin:18px 0 30px;border:1px solid #d7e7c7;border-radius:22px;background:linear-gradient(115deg,#edf6df,#fff9e8);box-shadow:var(--shadow)}
+.fact-of-day-icon{display:grid;place-items:center;flex:0 0 64px;width:64px;height:64px;border-radius:20px;background:#ffffffb8;font-size:34px}
+.fact-of-day-label{display:inline-block;color:#6d9447;font-size:.82rem;font-weight:850;letter-spacing:.07em;text-transform:uppercase}
+.fact-of-day h2{margin:2px 0 4px;color:var(--deep);font-size:1.45rem;line-height:1.25}
+.fact-of-day p{margin:0;color:var(--ink)}
+.fact-of-day-link{display:inline-block;margin-top:8px;font-weight:800;text-decoration:none}
+@media(max-width:560px){.fact-of-day{align-items:flex-start;gap:13px;padding:17px;margin:12px 0 22px;border-radius:18px}.fact-of-day-icon{flex-basis:48px;width:48px;height:48px;border-radius:15px;font-size:26px}.fact-of-day h2{font-size:1.2rem}.fact-of-day p{font-size:.95rem}}
