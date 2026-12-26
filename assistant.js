@@ -59,7 +59,7 @@
     questionInput.disabled = true;
     chatStatus.textContent = "Отправляю вопрос...";
     if (!API_BASE) {
-      addMessage("assistant", "Сервер ещё не подключён. Вопрос пока не отправлен. После настройки адреса Worker и его секретного ключа здесь появятся ответы ИИ.");
+      addMessage("assistant", "Сервер ещё не подключён. Вопрос пока не отправлен. После настройки серверной части владельцем сайта здесь появятся ответы ИИ.");
       chatStatus.textContent = "Сервер ИИ ещё не подключён.";
       history.pop();
       sendButton.disabled = false;
