@@ -14,39 +14,81 @@
     {id:"mint",name:"🍃 Мята",cls:"theme-mint"},
     {id:"sakura",name:"🌸 Сакура",cls:"theme-sakura"},
     {id:"graphite",name:"🩶 Графит",cls:"theme-graphite"},
-    {id:"aurora",name:"✨ Северное сияние",cls:"theme-aurora"}
+    {id:"aurora",name:"✨ Северное сияние",cls:"theme-aurora"},
+    {id:"forest",name:"🌲 Лес",cls:"theme-forest"},
+    {id:"sky",name:"☁️ Небо",cls:"theme-sky"},
+    {id:"coral",name:"🪸 Коралловая",cls:"theme-coral"},
+    {id:"lemon",name:"🍋 Лимон",cls:"theme-lemon"},
+    {id:"coffee",name:"☕ Кофейная",cls:"theme-coffee"},
+    {id:"ice",name:"🧊 Лёд",cls:"theme-ice"},
+    {id:"fire",name:"🔥 Огонь",cls:"theme-fire"},
+    {id:"tropical",name:"🌴 Тропики",cls:"theme-tropical"},
+    {id:"peach",name:"🍑 Персик",cls:"theme-peach"},
+    {id:"plum",name:"🍇 Слива",cls:"theme-plum"},
+    {id:"steel",name:"🔩 Сталь",cls:"theme-steel"},
+    {id:"gold",name:"🏆 Золото",cls:"theme-gold"},
+    {id:"rose",name:"🌹 Роза",cls:"theme-rose"},
+    {id:"Arctic",name:"❄️ Арктика",cls:"theme-Arctic"},
+    {id:"volcano",name:"🌋 Вулкан",cls:"theme-volcano"},
+    {id:"meadow",name:"🌼 Луг",cls:"theme-meadow"},
+    {id:"space",name:"🚀 Космос",cls:"theme-space"},
+    {id:"candy",name:"🍬 Конфетная",cls:"theme-candy"},
+    {id:"stone",name:"🪨 Камень",cls:"theme-stone"},
+    {id:"spring",name:"🌷 Весна",cls:"theme-spring"}
+  ];
+  var wallpapers=[
+    {id:"none",name:"Без обоев"},
+    {id:"leaves",name:"Листья"},
+    {id:"feathers",name:"Пёрышки"},
+    {id:"sky",name:"Облачное небо"},
+    {id:"stars",name:"Звёздная ночь"},
+    {id:"waves",name:"Морские волны"},
+    {id:"flowers",name:"Цветочный узор"},
+    {id:"geometry",name:"Геометрия"},
+    {id:"dots",name:"Горошек"},
+    {id:"stripes",name:"Полосы"},
+    {id:"aurora",name:"Северное сияние"},
+    {id:"sunrise",name:"Рассвет"}
   ];
   function hasClass(el,name){return el.classList?el.classList.contains(name):(" "+el.className+" ").indexOf(" "+name+" ")!==-1;}
   function addClass(el,name){if(el.classList){el.classList.add(name);}else if(!hasClass(el,name)){el.className+=(el.className?" ":"")+name;}}
-  function removeClass(el,name){if(el.classList){el.classList.remove(name);}else{el.className=(" "+el.className+" ").replace(" "+name+" "," ").replace(/^\s+|\s+$/g,"");}}
+  function removeClass(el,name){if(el.classList){el.classList.remove(name);}else{el.className=(" "+el.className+" ").replace(" "+name+" "," ").replace(/^\\s+|\\s+$/g,"");}}
   function toggleClass(el,name){var active=hasClass(el,name);if(active){removeClass(el,name);}else{addClass(el,name);}return !active;}
-  function findTheme(id){for(var i=0;i<themes.length;i++){if(themes[i].id===id){return themes[i];}}return themes[0];}
+  function findById(list,id){for(var i=0;i<list.length;i++){if(list[i].id===id){return list[i];}}return list[0];}
   function applyTheme(id){
-    var selected=findTheme(id),body=document.body;
-    for(var i=0;i<themes.length;i++){if(themes[i].cls){removeClass(body,themes[i].cls);}}
-    if(selected.cls){addClass(body,selected.cls);}
+    var selected=findById(themes,id),body=document.body;
+    for(var i=0;i<themes.length;i++){removeClass(body,themes[i].cls);}
+    addClass(body,selected.cls);
     try{localStorage.setItem("parrot-site-theme",selected.id);}catch(e){}
-    var select=document.getElementById("theme-choice");
-    if(select){select.value=selected.id;}
+    var select=document.getElementById("theme-choice");if(select){select.value=selected.id;}
   }
+  function applyWallpaper(id){
+    var selected=findById(wallpapers,id),body=document.body;
+    for(var i=0;i<wallpapers.length;i++){if(wallpapers[i].id!=="none"){removeClass(body,"wallpaper-"+wallpapers[i].id);}}
+    if(selected.id!=="none"){addClass(body,"wallpaper-"+selected.id);}
+    try{localStorage.setItem("parrot-site-wallpaper",selected.id);}catch(e){}
+    var select=document.getElementById("wallpaper-choice");if(select){select.value=selected.id;}
+  }
+  function options(list,selectedFirst){var out="";for(var i=selectedFirst?1:0;i<list.length;i++){out+='<option value="'+list[i].id+'">'+list[i].name+'</option>';}return out;}
   function init(){
     if(!document.body){return;}
-    var saved="parrots";
-    try{saved=localStorage.getItem("parrot-site-theme")||"parrots";}catch(e){}
-    var valid=false;
-    for(var i=0;i<themes.length;i++){if(themes[i].id===saved){valid=true;}}
-    if(!valid){saved="parrots";}
-    var options="";
-    for(var j=1;j<themes.length;j++){options+='<option value="'+themes[j].id+'">'+themes[j].name+'</option>';}
-    var wrap=document.createElement("div");
-    wrap.className="theme-picker";
-    wrap.innerHTML='<button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери оформление сайта</label><select id="theme-choice"><optgroup label="Основная тема"><option value="parrots">🦜 Попугайчики</option></optgroup><optgroup label="Дополнительные темы">'+options+'</optgroup></select><p class="theme-picker-note">Выбор сохраняется на этом устройстве.</p></div>';
+    var savedTheme="parrots",savedWallpaper="none";
+    try{savedTheme=localStorage.getItem("parrot-site-theme")||"parrots";savedWallpaper=localStorage.getItem("parrot-site-wallpaper")||"none";}catch(e){}
+    var themeOk=false,wallOk=false;
+    for(var i=0;i<themes.length;i++){if(themes[i].id===savedTheme){themeOk=true;}}
+    for(var j=0;j<wallpapers.length;j++){if(wallpapers[j].id===savedWallpaper){wallOk=true;}}
+    if(!themeOk){savedTheme="parrots";}if(!wallOk){savedWallpaper="none";}
+    var themeOptions='<option value="parrots">🦜 Попугайчики</option>'+options(themes,true);
+    var wallpaperOptions='<option value="none">Без обоев</option>'+options(wallpapers,true);
+    var wrap=document.createElement("div");wrap.className="appearance-picker";
+    wrap.innerHTML='<div class="appearance-buttons"><button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><button type="button" class="wallpaper-picker-toggle" aria-expanded="false" aria-controls="wallpaper-picker-panel">🖼️ Обои</button></div><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери тему оформления</label><select id="theme-choice">'+themeOptions+'</select><p class="theme-picker-note">Всего 35 тем. Выбор сохраняется на этом устройстве.</p></div><div class="wallpaper-picker-panel" id="wallpaper-picker-panel"><label for="wallpaper-choice">Фоновые обои сайта</label><select id="wallpaper-choice">'+wallpaperOptions+'</select><p class="theme-picker-note">Обои можно менять независимо от темы.</p></div>';
     document.body.appendChild(wrap);
-    var toggle=wrap.getElementsByTagName("button")[0];
-    var select=document.getElementById("theme-choice");
-    toggle.onclick=function(){var opened=toggleClass(wrap,"open");toggle.setAttribute("aria-expanded",opened?"true":"false");};
-    select.onchange=function(){applyTheme(select.value);};
-    applyTheme(saved);
+    var buttons=wrap.getElementsByTagName("button"),themeButton=buttons[0],wallButton=buttons[1];
+    var themeSelect=document.getElementById("theme-choice"),wallSelect=document.getElementById("wallpaper-choice");
+    themeButton.onclick=function(){var opened=toggleClass(wrap,"theme-open");removeClass(wrap,"wallpaper-open");themeButton.setAttribute("aria-expanded",opened?"true":"false");wallButton.setAttribute("aria-expanded","false");};
+    wallButton.onclick=function(){var opened=toggleClass(wrap,"wallpaper-open");removeClass(wrap,"theme-open");wallButton.setAttribute("aria-expanded",opened?"true":"false");themeButton.setAttribute("aria-expanded","false");};
+    themeSelect.onchange=function(){applyTheme(themeSelect.value);};wallSelect.onchange=function(){applyWallpaper(wallSelect.value);};
+    applyTheme(savedTheme);applyWallpaper(savedWallpaper);
   }
   if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init);}else{init();}
 })();
