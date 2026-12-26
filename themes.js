@@ -35,6 +35,10 @@
     {id:"candy",name:"🍬 Конфетная",cls:"theme-candy"},
     {id:"stone",name:"🪨 Камень",cls:"theme-stone"},
     {id:"spring",name:"🌷 Весна",cls:"theme-spring"},
+    {id:"christmas",name:"🎄 Новогодняя",cls:"theme-christmas"},
+    {id:"winter-night",name:"🌟 Зимняя ночь",cls:"theme-winter-night"},
+    {id:"santa",name:"🎅 Праздник Санты",cls:"theme-santa"},
+    {id:"gingerbread",name:"🍪 Пряничная",cls:"theme-gingerbread"}
   ];
   var wallpapers=[
     {id:"none",name:"Без обоев"},
@@ -49,6 +53,11 @@
     {id:"stripes",name:"Полосы"},
     {id:"aurora",name:"Северное сияние"},
     {id:"sunrise",name:"Рассвет"},
+    {id:"snow",name:"❄️ Снежинки"},
+    {id:"christmas-tree",name:"🎄 Новогодняя ёлка"},
+    {id:"ornaments",name:"🔴 Ёлочные шары"},
+    {id:"gingerbread",name:"🍪 Пряничный узор"},
+    {id:"lights",name:"✨ Праздничные огоньки"}
   ];
   function hasClass(el,name){return el.classList?el.classList.contains(name):(" "+el.className+" ").indexOf(" "+name+" ")!==-1;}
   function addClass(el,name){if(el.classList){el.classList.add(name);}else if(!hasClass(el,name)){el.className+=(el.className?" ":"")+name;}}
@@ -82,7 +91,7 @@
     var themeOptions='<option value="parrots">🦜 Попугайчики</option>'+options(themes,true);
     var wallpaperOptions='<option value="none">Без обоев</option>'+options(wallpapers,true);
     var wrap=document.createElement("div");wrap.className="appearance-picker";
-    wrap.innerHTML='<div class="appearance-buttons"><button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><button type="button" class="wallpaper-picker-toggle" aria-expanded="false" aria-controls="wallpaper-picker-panel">🖼️ Обои</button></div><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери тему оформления</label><select id="theme-choice">'+themeOptions+'</select><p class="theme-picker-note">Всего 35 тем. Выбор сохраняется на этом устройстве.</p></div><div class="wallpaper-picker-panel" id="wallpaper-picker-panel"><label for="wallpaper-choice">Фоновые обои сайта</label><select id="wallpaper-choice">'+wallpaperOptions+'</select><p class="theme-picker-note">Обои можно менять независимо от темы.</p></div>';
+    wrap.innerHTML='<div class="appearance-buttons"><button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><button type="button" class="wallpaper-picker-toggle" aria-expanded="false" aria-controls="wallpaper-picker-panel">🖼️ Обои</button></div><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери тему оформления</label><select id="theme-choice">'+themeOptions+'</select><p class="theme-picker-note">Всего 39 тем. Выбор сохраняется на этом устройстве.</p></div><div class="wallpaper-picker-panel" id="wallpaper-picker-panel"><label for="wallpaper-choice">Фоновые обои сайта</label><select id="wallpaper-choice">'+wallpaperOptions+'</select><p class="theme-picker-note">Обои можно менять независимо от темы.</p></div>';
     document.body.appendChild(wrap);
 
     var buttons=wrap.getElementsByTagName("button"),themeButton=buttons[0],wallButton=buttons[1];
