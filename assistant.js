@@ -68,7 +68,7 @@
       return;
     }
     try {
-      const response = await fetch(API_BASE.replace(/\\/$/, "") + "/api/chat", {
+      const response = await fetch(API_BASE.replace(/\/$/, "") + "/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: history.slice(-12) })
@@ -104,7 +104,7 @@
     button.disabled = true;
     status.textContent = "Отправляю заявку...";
     try {
-      const response = await fetch(API_BASE.replace(/\\/$/, "") + "/api/report", {
+      const response = await fetch(API_BASE.replace(/\/$/, "") + "/api/report", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ description, page: location.origin + location.pathname })
