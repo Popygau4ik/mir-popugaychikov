@@ -82,3 +82,38 @@ body.theme-midnight .button{background:#718bd0;color:#101a31}
 body.theme-ocean footer,body.theme-sunset footer,body.theme-lavender footer,body.theme-cherry footer,body.theme-desert footer,body.theme-mint footer,body.theme-sakura footer,body.theme-graphite footer,body.theme-aurora footer{background:var(--lime);color:var(--muted)}
 body.theme-ocean .brand,body.theme-sunset .brand,body.theme-lavender .brand,body.theme-cherry .brand,body.theme-desert .brand,body.theme-mint .brand,body.theme-sakura .brand,body.theme-graphite .brand,body.theme-aurora .brand{color:var(--deep)}
 body.theme-ocean .nav a,body.theme-sunset .nav a,body.theme-lavender .nav a,body.theme-cherry .nav a,body.theme-desert .nav a,body.theme-mint .nav a,body.theme-sakura .nav a,body.theme-graphite .nav a,body.theme-aurora .nav a{color:var(--deep);border-color:var(--line)}
+
+/* Общие обои и контрастные элементы для всех цветовых тем */
+body.theme-grass{background-image:radial-gradient(ellipse at 8% 12%,#d5eebd 0,transparent 38%),radial-gradient(ellipse at 92% 82%,#d8edc7 0,transparent 42%)}
+body.theme-serenity{background-image:radial-gradient(ellipse at 10% 15%,#dce7fa 0,transparent 42%),radial-gradient(ellipse at 90% 85%,#e9e0f5 0,transparent 44%)}
+body.theme-xp{background-image:linear-gradient(135deg,#e5f1ff,#c8def5 50%,#eaf3ff)}
+body.theme-98{background-image:repeating-linear-gradient(0deg,#c0c0c0,#c0c0c0 3px,#c5c5c5 4px,#c5c5c5 6px)}
+body.theme-ocean{background-image:radial-gradient(ellipse at 10% 12%,#c5e9ef 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#d8eff3 0,transparent 45%)}
+body.theme-sunset{background-image:radial-gradient(ellipse at 8% 10%,#ffd9bf 0,transparent 42%),radial-gradient(ellipse at 90% 90%,#f7d3c9 0,transparent 44%)}
+body.theme-lavender{background-image:radial-gradient(ellipse at 10% 12%,#e4d8f4 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#eee5f8 0,transparent 44%)}
+body.theme-cherry{background-image:radial-gradient(ellipse at 8% 12%,#f4d0dc 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#f7dce4 0,transparent 44%)}
+body.theme-midnight{background-image:radial-gradient(ellipse at 12% 12%,#2b3d61 0,transparent 45%),radial-gradient(ellipse at 88% 88%,#332c51 0,transparent 45%)}
+body.theme-desert{background-image:radial-gradient(ellipse at 10% 12%,#f0dfb8 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#ead7ae 0,transparent 45%)}
+body.theme-mint{background-image:radial-gradient(ellipse at 10% 12%,#cceee0 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#d9f1e7 0,transparent 45%)}
+body.theme-sakura{background-image:radial-gradient(ellipse at 10% 12%,#f8dce7 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#f9e5ed 0,transparent 45%)}
+body.theme-graphite{background-image:radial-gradient(ellipse at 10% 12%,#d9dfe5 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#e4e7eb 0,transparent 45%)}
+body.theme-aurora{background-image:radial-gradient(ellipse at 10% 12%,#cdeadd 0,transparent 42%),radial-gradient(ellipse at 90% 88%,#dce1f4 0,transparent 45%)}
+body[class*="theme-"] .card-link,body[class*="theme-"] .fact-of-day-link,body[class*="theme-"] .footer-links a{color:var(--deep);font-weight:800}
+body[class*="theme-"] .button{background:var(--deep);color:#fff;border-color:var(--deep)}
+body.theme-midnight .button{background:#91aaff;color:#101a31;border-color:#91aaff}
+body.theme-98 .button{background:#d4d0c8;color:#000080;border:2px outset #fff}
+body[class*="theme-"] .nav a{color:var(--deep);border-color:var(--line)}
+body.theme-midnight .nav a{color:#edf1ff}
+body.theme-xp .nav a{color:#064b91}
+body.theme-98 .nav a{color:#000080}
+body[class*="theme-"] .card,body[class*="theme-"] .content-card,body[class*="theme-"] .species,body[class*="theme-"] .fact-item{background:var(--paper);color:var(--ink);border-color:var(--line)}
+body.theme-98 .card,body.theme-98 .content-card,body.theme-98 .species,body.theme-98 .fact-item{background:#d4d0c8;border:2px outset #fff}
+body.theme-midnight .card-link,body.theme-midnight .fact-of-day-link,body.theme-midnight .footer-links a{color:#c5d4ff}
+.image-unavailable{min-height:110px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;background:var(--paper);color:var(--muted);font-weight:700;border:1px dashed var(--line)}
+.legacy-android .grid,.legacy-android .species-list,.legacy-android .fact-list{display:block}
+.legacy-android .card,.legacy-android .species,.legacy-android .fact-item{display:block;margin:12px 0}
+.legacy-android .card img,.legacy-android .species img{width:100%;height:auto;max-height:220px;object-fit:contain}
+.legacy-android .hero{display:block}
+.legacy-android .hero-art{min-height:130px}
+.legacy-android .fact-of-day{display:block}
+.legacy-android .fact-of-day-icon{display:none}
