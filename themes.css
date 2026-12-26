@@ -1,0 +1,40 @@
+/* Темы оформления сайта «Мир попугайчиков» */
+:root{--theme-panel-bg:#fffef9;--theme-panel-ink:#26352a}
+body.theme-grass{--bg:#e9f4df;--paper:#f8fff1;--ink:#263b24;--muted:#587052;--green:#477b32;--deep:#285522;--lime:#c8e8a6;--line:#c8dfb8;--gold:#e5c96d;--shadow:0 10px 28px #284b2018}
+body.theme-grass .site-header{background:linear-gradient(125deg,#b8df8c,#e7f4cf 60%,#cde8a8)}
+body.theme-grass .hero-art{background:linear-gradient(145deg,#a9d77c,#e4f2c6 65%,#f2e6a9)}
+body.theme-grass .feature,body.theme-grass .fact-of-day{background:linear-gradient(120deg,#d9edc4,#f8f5d8)}
+body.theme-serenity{--bg:#eef1f8;--paper:#fff;--ink:#30384b;--muted:#68738a;--green:#6579a8;--deep:#394c78;--lime:#dce5fa;--line:#d8deed;--gold:#e7d9a7;--shadow:0 14px 38px #35466b14}
+body.theme-serenity .site-header{background:linear-gradient(125deg,#dce6f7,#f3f0fb 60%,#e3eafa)}
+body.theme-serenity .hero-art{background:linear-gradient(145deg,#c9d9f2,#e9e8f7 65%,#f5e9df)}
+body.theme-serenity .feature,body.theme-serenity .fact-of-day{background:linear-gradient(120deg,#e3eafa,#f7f2fb)}
+body.theme-xp{--bg:#e7eef8;--paper:#fff;--ink:#172c4d;--muted:#53677f;--green:#0759a5;--deep:#064b91;--lime:#c9e4ff;--line:#9bbce0;--gold:#f6d77c;--shadow:0 5px 16px #173e7022;font-family:Tahoma,Arial,sans-serif}
+body.theme-xp .site-header{background:linear-gradient(180deg,#5ba6ee,#1765b7 70%,#0b4c9a);border-bottom:3px solid #f5d66b}
+body.theme-xp .brand,.theme-xp .brand-name,.theme-xp .brand-tag{color:#fff}
+body.theme-xp .brand-mark{border-radius:9px}
+body.theme-xp .nav a{border-radius:5px;background:linear-gradient(#fff,#d8eaff);border:1px solid #6b9bc8;color:#064b91}
+body.theme-xp .nav a:hover,body.theme-xp .nav a[aria-current=page]{background:linear-gradient(#3f9be9,#0755a5);color:#fff}
+body.theme-xp .card,body.theme-xp .content-card,body.theme-xp .species,body.theme-xp .fact-item{border:1px solid #8eb3d9;border-radius:7px}
+body.theme-xp .button{border-radius:5px;background:linear-gradient(#62b5ff,#1264bd);border:1px solid #07519a}
+body.theme-xp footer{background:#d5e7f8}
+body.theme-98{--bg:#c0c0c0;--paper:#dfdfdf;--ink:#111;--muted:#333;--green:#000080;--deep:#000080;--lime:#d6d6d6;--line:#777;--gold:#ffff00;--shadow:none;font-family:Arial,sans-serif}
+body.theme-98 .site-header{background:#c0c0c0;border:2px outset #fff;overflow:visible}
+body.theme-98 .brand-name{font-family:Arial,sans-serif;color:#000080}
+body.theme-98 .brand-tag{color:#222}
+body.theme-98 .brand-mark,body.theme-98 .card,body.theme-98 .content-card,body.theme-98 .species,body.theme-98 .fact-item,body.theme-98 .feature,body.theme-98 .fact-of-day{border:2px outset #fff;border-radius:0;box-shadow:none;background:#d4d0c8}
+body.theme-98 .nav a{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080}
+body.theme-98 .nav a:hover,body.theme-98 .nav a[aria-current=page]{border-style:inset;background:#000080;color:#fff}
+body.theme-98 .button{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080;box-shadow:none}
+body.theme-98 .hero-art{border:2px inset #fff;border-radius:0;background:#008080}
+body.theme-98 .hero h1,body.theme-98 .section h2,body.theme-98 .page-title,body.theme-98 .content-card h2,body.theme-98 .card h3{color:#000080}
+body.theme-98 footer{background:#c0c0c0;border-top:2px outset #fff}
+.theme-picker{position:fixed;right:14px;bottom:14px;z-index:9999;font-family:Arial,sans-serif;color:#26352a}
+.theme-picker-toggle{border:1px solid #b7c9aa;border-radius:999px;padding:11px 16px;background:#205337;color:#fff;font-size:14px;font-weight:bold;box-shadow:0 4px 14px #0002;cursor:pointer}
+.theme-picker-panel{display:none;position:absolute;right:0;bottom:52px;width:235px;padding:14px;background:#fff;border:1px solid #cbd8c3;border-radius:14px;box-shadow:0 10px 30px #0003}
+.theme-picker.open .theme-picker-panel{display:block}
+.theme-picker-panel label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}
+.theme-picker-panel select{width:100%;padding:10px;border:1px solid #aebca6;border-radius:8px;background:#fff;color:#222;font-size:14px}
+.theme-picker-note{font-size:11px;color:#68766b;margin:8px 0 0}
+.theme-98 .theme-picker-toggle{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080;box-shadow:none}
+.theme-98 .theme-picker-panel{border:2px outset #fff;border-radius:0;background:#d4d0c8;box-shadow:none}
+@media(max-width:560px){.theme-picker{right:9px;bottom:9px}.theme-picker-toggle{padding:10px 13px}.theme-picker-panel{width:210px}}
