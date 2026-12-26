@@ -119,3 +119,155 @@ body.theme-midnight .card-link,body.theme-midnight .fact-of-day-link,body.theme-
 .legacy-android .fact-of-day-icon{display:none}
 
 body.theme-parrots{background-image:radial-gradient(ellipse at 8% 12%,#e4f0d5 0,transparent 42%),radial-gradient(ellipse at 92% 88%,#eef2d8 0,transparent 44%)}
+
+
+/* Двадцать новых тем оформления (всего 35) */
+body.theme-forest{--bg:#e9f3e7;--paper:#fbfff9;--ink:#29452d;--muted:#4c8150;--green:#4c8150;--deep:#315b38;--lime:#cfe4ca;--line:#c9ddc7;--gold:#e7d28c;--shadow:0 10px 28px #26352a18}
+body.theme-forest .site-header{background:linear-gradient(125deg,#cfe4ca,#e9f3e7 60%,#c9ddc7)}
+body.theme-forest .hero-art{background:linear-gradient(145deg,#4c8150,#cfe4ca 65%,#e7d28c)}
+body.theme-forest .button{background:#315b38;color:#fff;border-color:#315b38}
+body.theme-forest .nav a{color:#315b38;border-color:#c9ddc7}
+body.theme-forest footer{background:#cfe4ca;color:#4c8150}
+body.theme-sky{--bg:#eaf4ff;--paper:#fbfdff;--ink:#24415d;--muted:#5487b7;--green:#5487b7;--deep:#315d8a;--lime:#d5e8fa;--line:#cfdfef;--gold:#f0d48b;--shadow:0 10px 28px #26352a18}
+body.theme-sky .site-header{background:linear-gradient(125deg,#d5e8fa,#eaf4ff 60%,#cfdfef)}
+body.theme-sky .hero-art{background:linear-gradient(145deg,#5487b7,#d5e8fa 65%,#f0d48b)}
+body.theme-sky .button{background:#315d8a;color:#fff;border-color:#315d8a}
+body.theme-sky .nav a{color:#315d8a;border-color:#cfdfef}
+body.theme-sky footer{background:#d5e8fa;color:#5487b7}
+body.theme-coral{--bg:#fff0eb;--paper:#fffaf8;--ink:#57352f;--muted:#c46c59;--green:#c46c59;--deep:#914838;--lime:#f4d1c8;--line:#edcec6;--gold:#f0cd85;--shadow:0 10px 28px #26352a18}
+body.theme-coral .site-header{background:linear-gradient(125deg,#f4d1c8,#fff0eb 60%,#edcec6)}
+body.theme-coral .hero-art{background:linear-gradient(145deg,#c46c59,#f4d1c8 65%,#f0cd85)}
+body.theme-coral .button{background:#914838;color:#fff;border-color:#914838}
+body.theme-coral .nav a{color:#914838;border-color:#edcec6}
+body.theme-coral footer{background:#f4d1c8;color:#c46c59}
+body.theme-lemon{--bg:#fbf7df;--paper:#fffef5;--ink:#514a25;--muted:#9c8c35;--green:#9c8c35;--deep:#71641f;--lime:#eee6a8;--line:#e6dda0;--gold:#e6c86c;--shadow:0 10px 28px #26352a18}
+body.theme-lemon .site-header{background:linear-gradient(125deg,#eee6a8,#fbf7df 60%,#e6dda0)}
+body.theme-lemon .hero-art{background:linear-gradient(145deg,#9c8c35,#eee6a8 65%,#e6c86c)}
+body.theme-lemon .button{background:#71641f;color:#fff;border-color:#71641f}
+body.theme-lemon .nav a{color:#71641f;border-color:#e6dda0}
+body.theme-lemon footer{background:#eee6a8;color:#9c8c35}
+body.theme-coffee{--bg:#f1e9df;--paper:#fffaf4;--ink:#49382c;--muted:#947052;--green:#947052;--deep:#6e4e35;--lime:#e6d4bf;--line:#dfcbb5;--gold:#d9b66e;--shadow:0 10px 28px #26352a18}
+body.theme-coffee .site-header{background:linear-gradient(125deg,#e6d4bf,#f1e9df 60%,#dfcbb5)}
+body.theme-coffee .hero-art{background:linear-gradient(145deg,#947052,#e6d4bf 65%,#d9b66e)}
+body.theme-coffee .button{background:#6e4e35;color:#fff;border-color:#6e4e35}
+body.theme-coffee .nav a{color:#6e4e35;border-color:#dfcbb5}
+body.theme-coffee footer{background:#e6d4bf;color:#947052}
+body.theme-ice{--bg:#eaf5f8;--paper:#fbfeff;--ink:#29434b;--muted:#6596a5;--green:#6596a5;--deep:#3c6c7c;--lime:#cde8ee;--line:#c8e0e7;--gold:#e7d69b;--shadow:0 10px 28px #26352a18}
+body.theme-ice .site-header{background:linear-gradient(125deg,#cde8ee,#eaf5f8 60%,#c8e0e7)}
+body.theme-ice .hero-art{background:linear-gradient(145deg,#6596a5,#cde8ee 65%,#e7d69b)}
+body.theme-ice .button{background:#3c6c7c;color:#fff;border-color:#3c6c7c}
+body.theme-ice .nav a{color:#3c6c7c;border-color:#c8e0e7}
+body.theme-ice footer{background:#cde8ee;color:#6596a5}
+body.theme-fire{--bg:#fff0e5;--paper:#fffaf5;--ink:#543329;--muted:#c15b35;--green:#c15b35;--deep:#8d3c24;--lime:#f5d0b7;--line:#ecc6ad;--gold:#f2c46b;--shadow:0 10px 28px #26352a18}
+body.theme-fire .site-header{background:linear-gradient(125deg,#f5d0b7,#fff0e5 60%,#ecc6ad)}
+body.theme-fire .hero-art{background:linear-gradient(145deg,#c15b35,#f5d0b7 65%,#f2c46b)}
+body.theme-fire .button{background:#8d3c24;color:#fff;border-color:#8d3c24}
+body.theme-fire .nav a{color:#8d3c24;border-color:#ecc6ad}
+body.theme-fire footer{background:#f5d0b7;color:#c15b35}
+body.theme-tropical{--bg:#eaf5e8;--paper:#fbfff9;--ink:#244333;--muted:#3b8b5c;--green:#3b8b5c;--deep:#246440;--lime:#c9e8bd;--line:#c5e2c4;--gold:#efd17c;--shadow:0 10px 28px #26352a18}
+body.theme-tropical .site-header{background:linear-gradient(125deg,#c9e8bd,#eaf5e8 60%,#c5e2c4)}
+body.theme-tropical .hero-art{background:linear-gradient(145deg,#3b8b5c,#c9e8bd 65%,#efd17c)}
+body.theme-tropical .button{background:#246440;color:#fff;border-color:#246440}
+body.theme-tropical .nav a{color:#246440;border-color:#c5e2c4}
+body.theme-tropical footer{background:#c9e8bd;color:#3b8b5c}
+body.theme-peach{--bg:#fff1e9;--paper:#fffaf6;--ink:#593c34;--muted:#c77e61;--green:#c77e61;--deep:#94553f;--lime:#f5d8c8;--line:#efd0c1;--gold:#edca83;--shadow:0 10px 28px #26352a18}
+body.theme-peach .site-header{background:linear-gradient(125deg,#f5d8c8,#fff1e9 60%,#efd0c1)}
+body.theme-peach .hero-art{background:linear-gradient(145deg,#c77e61,#f5d8c8 65%,#edca83)}
+body.theme-peach .button{background:#94553f;color:#fff;border-color:#94553f}
+body.theme-peach .nav a{color:#94553f;border-color:#efd0c1}
+body.theme-peach footer{background:#f5d8c8;color:#c77e61}
+body.theme-plum{--bg:#f2eafa;--paper:#fffaff;--ink:#41304e;--muted:#8662a5;--green:#8662a5;--deep:#60417f;--lime:#e2d1ef;--line:#dccccd;--gold:#e8d09a;--shadow:0 10px 28px #26352a18}
+body.theme-plum .site-header{background:linear-gradient(125deg,#e2d1ef,#f2eafa 60%,#dccccd)}
+body.theme-plum .hero-art{background:linear-gradient(145deg,#8662a5,#e2d1ef 65%,#e8d09a)}
+body.theme-plum .button{background:#60417f;color:#fff;border-color:#60417f}
+body.theme-plum .nav a{color:#60417f;border-color:#dccccd}
+body.theme-plum footer{background:#e2d1ef;color:#8662a5}
+body.theme-steel{--bg:#eceff2;--paper:#fff;--ink:#29343e;--muted:#647989;--green:#647989;--deep:#405464;--lime:#d5dfe5;--line:#cbd5dc;--gold:#d8c58c;--shadow:0 10px 28px #26352a18}
+body.theme-steel .site-header{background:linear-gradient(125deg,#d5dfe5,#eceff2 60%,#cbd5dc)}
+body.theme-steel .hero-art{background:linear-gradient(145deg,#647989,#d5dfe5 65%,#d8c58c)}
+body.theme-steel .button{background:#405464;color:#fff;border-color:#405464}
+body.theme-steel .nav a{color:#405464;border-color:#cbd5dc}
+body.theme-steel footer{background:#d5dfe5;color:#647989}
+body.theme-gold{--bg:#f8f1df;--paper:#fffdf6;--ink:#4c4025;--muted:#a48739;--green:#a48739;--deep:#786022;--lime:#ecdfb7;--line:#e7d9b0;--gold:#e4c36f;--shadow:0 10px 28px #26352a18}
+body.theme-gold .site-header{background:linear-gradient(125deg,#ecdfb7,#f8f1df 60%,#e7d9b0)}
+body.theme-gold .hero-art{background:linear-gradient(145deg,#a48739,#ecdfb7 65%,#e4c36f)}
+body.theme-gold .button{background:#786022;color:#fff;border-color:#786022}
+body.theme-gold .nav a{color:#786022;border-color:#e7d9b0}
+body.theme-gold footer{background:#ecdfb7;color:#a48739}
+body.theme-rose{--bg:#faedf1;--paper:#fffafd;--ink:#50313d;--muted:#ae6681;--green:#ae6681;--deep:#80445d;--lime:#f0d5e0;--line:#ebcbd8;--gold:#edce8e;--shadow:0 10px 28px #26352a18}
+body.theme-rose .site-header{background:linear-gradient(125deg,#f0d5e0,#faedf1 60%,#ebcbd8)}
+body.theme-rose .hero-art{background:linear-gradient(145deg,#ae6681,#f0d5e0 65%,#edce8e)}
+body.theme-rose .button{background:#80445d;color:#fff;border-color:#80445d}
+body.theme-rose .nav a{color:#80445d;border-color:#ebcbd8}
+body.theme-rose footer{background:#f0d5e0;color:#ae6681}
+body.theme-arctic{--bg:#edf5fb;--paper:#fff;--ink:#2d4056;--muted:#6f9cc0;--green:#6f9cc0;--deep:#456b91;--lime:#d6e8f7;--line:#cbdfee;--gold:#e6d49b;--shadow:0 10px 28px #26352a18}
+body.theme-arctic .site-header{background:linear-gradient(125deg,#d6e8f7,#edf5fb 60%,#cbdfee)}
+body.theme-arctic .hero-art{background:linear-gradient(145deg,#6f9cc0,#d6e8f7 65%,#e6d49b)}
+body.theme-arctic .button{background:#456b91;color:#fff;border-color:#456b91}
+body.theme-arctic .nav a{color:#456b91;border-color:#cbdfee}
+body.theme-arctic footer{background:#d6e8f7;color:#6f9cc0}
+body.theme-volcano{--bg:#f2e9e5;--paper:#fffaf8;--ink:#49302b;--muted:#a65b4b;--green:#a65b4b;--deep:#773d34;--lime:#e7c9c0;--line:#dfbfb7;--gold:#e5c17d;--shadow:0 10px 28px #26352a18}
+body.theme-volcano .site-header{background:linear-gradient(125deg,#e7c9c0,#f2e9e5 60%,#dfbfb7)}
+body.theme-volcano .hero-art{background:linear-gradient(145deg,#a65b4b,#e7c9c0 65%,#e5c17d)}
+body.theme-volcano .button{background:#773d34;color:#fff;border-color:#773d34}
+body.theme-volcano .nav a{color:#773d34;border-color:#dfbfb7}
+body.theme-volcano footer{background:#e7c9c0;color:#a65b4b}
+body.theme-meadow{--bg:#f2f5df;--paper:#fffef6;--ink:#41472b;--muted:#7f9346;--green:#7f9346;--deep:#596c2d;--lime:#e2e9b9;--line:#dce4ae;--gold:#e8d18a;--shadow:0 10px 28px #26352a18}
+body.theme-meadow .site-header{background:linear-gradient(125deg,#e2e9b9,#f2f5df 60%,#dce4ae)}
+body.theme-meadow .hero-art{background:linear-gradient(145deg,#7f9346,#e2e9b9 65%,#e8d18a)}
+body.theme-meadow .button{background:#596c2d;color:#fff;border-color:#596c2d}
+body.theme-meadow .nav a{color:#596c2d;border-color:#dce4ae}
+body.theme-meadow footer{background:#e2e9b9;color:#7f9346}
+body.theme-space{--bg:#e9eaf7;--paper:#fafaff;--ink:#292c50;--muted:#656bb0;--green:#656bb0;--deep:#444985;--lime:#d4d7f1;--line:#d0d1ec;--gold:#ebd28b;--shadow:0 10px 28px #26352a18}
+body.theme-space .site-header{background:linear-gradient(125deg,#d4d7f1,#e9eaf7 60%,#d0d1ec)}
+body.theme-space .hero-art{background:linear-gradient(145deg,#656bb0,#d4d7f1 65%,#ebd28b)}
+body.theme-space .button{background:#444985;color:#fff;border-color:#444985}
+body.theme-space .nav a{color:#444985;border-color:#d0d1ec}
+body.theme-space footer{background:#d4d7f1;color:#656bb0}
+body.theme-candy{--bg:#fff0f6;--paper:#fffaff;--ink:#50364a;--muted:#b96d9b;--green:#b96d9b;--deep:#864c75;--lime:#f4d4e8;--line:#edcde1;--gold:#efd18c;--shadow:0 10px 28px #26352a18}
+body.theme-candy .site-header{background:linear-gradient(125deg,#f4d4e8,#fff0f6 60%,#edcde1)}
+body.theme-candy .hero-art{background:linear-gradient(145deg,#b96d9b,#f4d4e8 65%,#efd18c)}
+body.theme-candy .button{background:#864c75;color:#fff;border-color:#864c75}
+body.theme-candy .nav a{color:#864c75;border-color:#edcde1}
+body.theme-candy footer{background:#f4d4e8;color:#b96d9b}
+body.theme-stone{--bg:#eeece7;--paper:#fffefa;--ink:#393833;--muted:#77756c;--green:#77756c;--deep:#55534d;--lime:#dedbd1;--line:#d6d3ca;--gold:#ddc98b;--shadow:0 10px 28px #26352a18}
+body.theme-stone .site-header{background:linear-gradient(125deg,#dedbd1,#eeece7 60%,#d6d3ca)}
+body.theme-stone .hero-art{background:linear-gradient(145deg,#77756c,#dedbd1 65%,#ddc98b)}
+body.theme-stone .button{background:#55534d;color:#fff;border-color:#55534d}
+body.theme-stone .nav a{color:#55534d;border-color:#d6d3ca}
+body.theme-stone footer{background:#dedbd1;color:#77756c}
+body.theme-spring{--bg:#f0f7e9;--paper:#fffefb;--ink:#354b31;--muted:#78a65b;--green:#78a65b;--deep:#4f7b3c;--lime:#d8edc7;--line:#d1e5c4;--gold:#e8d28b;--shadow:0 10px 28px #26352a18}
+body.theme-spring .site-header{background:linear-gradient(125deg,#d8edc7,#f0f7e9 60%,#d1e5c4)}
+body.theme-spring .hero-art{background:linear-gradient(145deg,#78a65b,#d8edc7 65%,#e8d28b)}
+body.theme-spring .button{background:#4f7b3c;color:#fff;border-color:#4f7b3c}
+body.theme-spring .nav a{color:#4f7b3c;border-color:#d1e5c4}
+body.theme-spring footer{background:#d8edc7;color:#78a65b}
+
+/* Отдельная панель тем и обоев */
+.appearance-picker{position:fixed;right:14px;top:14px;z-index:9999;font-family:Arial,sans-serif;color:#26352a}
+.appearance-buttons{display:flex;gap:7px;align-items:center;justify-content:flex-end}
+.theme-picker-toggle,.wallpaper-picker-toggle{border:1px solid #b7c9aa;border-radius:999px;padding:11px 14px;background:#205337;color:#fff;font-size:14px;font-weight:bold;box-shadow:0 4px 14px #0002;cursor:pointer;white-space:nowrap}
+.wallpaper-picker-toggle{background:#426b85;border-color:#b8cbd5}
+.theme-picker-panel,.wallpaper-picker-panel{display:none;position:absolute;right:0;top:52px;width:245px;padding:14px;background:#fff;border:1px solid #cbd8c3;border-radius:14px;box-shadow:0 10px 30px #0003}
+.appearance-picker.theme-open .theme-picker-panel,.appearance-picker.wallpaper-open .wallpaper-picker-panel{display:block}
+.wallpaper-picker-panel{top:52px}
+.theme-picker-panel label,.wallpaper-picker-panel label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}
+.theme-picker-panel select,.wallpaper-picker-panel select{width:100%;padding:10px;border:1px solid #aebca6;border-radius:8px;background:#fff;color:#222;font-size:14px}
+.theme-picker-note{font-size:11px;color:#68766b;margin:8px 0 0}
+.theme-98 .theme-picker-toggle,.theme-98 .wallpaper-picker-toggle{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080;box-shadow:none}
+.theme-98 .theme-picker-panel,.theme-98 .wallpaper-picker-panel{border:2px outset #fff;border-radius:0;background:#d4d0c8;box-shadow:none}
+@media(max-width:560px){.appearance-picker{right:9px;top:9px}.appearance-buttons{gap:5px}.theme-picker-toggle,.wallpaper-picker-toggle{padding:9px 10px;font-size:12px}.theme-picker-panel,.wallpaper-picker-panel{width:220px;top:48px}}
+/* Выбираемые фоновые обои. Они не меняют выбранную цветовую тему. */
+body.wallpaper-leaves{background-image:radial-gradient(ellipse at 15% 20%,#b8d9a0 0,transparent 30%),radial-gradient(ellipse at 85% 75%,#d4e9b8 0,transparent 35%),repeating-linear-gradient(135deg,transparent 0 28px,#8ebd7130 29px 31px,transparent 32px 58px)}
+body.wallpaper-feathers{background-image:radial-gradient(ellipse at 20% 30%,#d7e9c9 0,transparent 28%),radial-gradient(ellipse at 80% 70%,#f1dfb7 0,transparent 30%),repeating-linear-gradient(45deg,transparent 0 34px,#789c6b22 35px 37px,transparent 38px 68px)}
+body.wallpaper-sky{background-image:linear-gradient(180deg,#c9e5f5,#edf6fa 55%,#dcebdc)}
+body.wallpaper-stars{background-color:#18233e;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#b8c9ff 1px,transparent 1.5px),linear-gradient(145deg,#17213d,#343052);background-size:38px 38px,61px 61px,100% 100%;background-position:0 0,19px 17px,0 0}
+body.wallpaper-waves{background-image:repeating-radial-gradient(ellipse at 50% 100%,#a8dce8 0 12px,#d9f0f3 13px 27px,#edf7f5 28px 42px)}
+body.wallpaper-flowers{background-image:radial-gradient(circle at 20px 20px,#f5c6d7 0 5px,transparent 6px),radial-gradient(circle at 20px 20px,#f0d98a 0 2px,transparent 3px),linear-gradient(135deg,#f8edf1,#eff5e7);background-size:48px 48px,48px 48px,100% 100%}
+body.wallpaper-geometry{background-image:linear-gradient(30deg,#cfe1d6 12%,transparent 12.5%,transparent 87%,#cfe1d6 87.5%),linear-gradient(150deg,#dce9f2 12%,transparent 12.5%,transparent 87%,#dce9f2 87.5%),linear-gradient(30deg,#e9f0dc 12%,transparent 12.5%,transparent 87%,#e9f0dc 87.5%);background-size:70px 120px}
+body.wallpaper-dots{background-image:radial-gradient(#8bad7933 2px,transparent 2.5px);background-size:24px 24px}
+body.wallpaper-stripes{background-image:repeating-linear-gradient(135deg,#dcebd3 0 18px,#eef4e8 18px 36px,#e5edf5 36px 54px)}
+body.wallpaper-aurora{background-image:radial-gradient(ellipse at 15% 20%,#91d6bd 0,transparent 38%),radial-gradient(ellipse at 75% 30%,#b5c9ef 0,transparent 42%),radial-gradient(ellipse at 60% 90%,#d7bce8 0,transparent 45%),linear-gradient(145deg,#e9f3ed,#e9edf7)}
+body.wallpaper-sunrise{background-image:linear-gradient(180deg,#f6c9ae 0%,#f9e3c1 35%,#e5eff0 72%,#c8dfd4 100%)}
+body.wallpaper-stars .card,body.wallpaper-stars .content-card,body.wallpaper-stars .species,body.wallpaper-stars .fact-item,body.wallpaper-stars .fact-of-day{background:#242d47;color:#edf1ff;border-color:#465574}
+body.wallpaper-stars .card h3,body.wallpaper-stars .content-card h2,body.wallpaper-stars .species h3,body.wallpaper-stars .fact-of-day h2{color:#d2ddff}
