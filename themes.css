@@ -28,13 +28,13 @@ body.theme-98 .button{border:2px outset #fff;border-radius:0;background:#d4d0c8;
 body.theme-98 .hero-art{border:2px inset #fff;border-radius:0;background:#008080}
 body.theme-98 .hero h1,body.theme-98 .section h2,body.theme-98 .page-title,body.theme-98 .content-card h2,body.theme-98 .card h3{color:#000080}
 body.theme-98 footer{background:#c0c0c0;border-top:2px outset #fff}
-.theme-picker{position:fixed;right:14px;bottom:82px;z-index:9999;font-family:Arial,sans-serif;color:#26352a}
+.theme-picker{position:fixed;right:14px;top:14px;bottom:auto;z-index:9999;font-family:Arial,sans-serif;color:#26352a}
 .theme-picker-toggle{border:1px solid #b7c9aa;border-radius:999px;padding:11px 16px;background:#205337;color:#fff;font-size:14px;font-weight:bold;box-shadow:0 4px 14px #0002;cursor:pointer}
-.theme-picker-panel{display:none;position:absolute;right:0;bottom:52px;width:235px;padding:14px;background:#fff;border:1px solid #cbd8c3;border-radius:14px;box-shadow:0 10px 30px #0003}
+.theme-picker-panel{display:none;position:absolute;right:0;top:52px;bottom:auto;width:235px;padding:14px;background:#fff;border:1px solid #cbd8c3;border-radius:14px;box-shadow:0 10px 30px #0003}
 .theme-picker.open .theme-picker-panel{display:block}
 .theme-picker-panel label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}
 .theme-picker-panel select{width:100%;padding:10px;border:1px solid #aebca6;border-radius:8px;background:#fff;color:#222;font-size:14px}
 .theme-picker-note{font-size:11px;color:#68766b;margin:8px 0 0}
 .theme-98 .theme-picker-toggle{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080;box-shadow:none}
 .theme-98 .theme-picker-panel{border:2px outset #fff;border-radius:0;background:#d4d0c8;box-shadow:none}
-@media(max-width:560px){.theme-picker{right:9px;bottom:68px}.theme-picker-toggle{padding:10px 13px}.theme-picker-panel{width:210px}}
+@media(max-width:560px){.theme-picker{right:9px;top:9px;bottom:auto}.theme-picker-toggle{padding:10px 13px}.theme-picker-panel{width:210px}}
