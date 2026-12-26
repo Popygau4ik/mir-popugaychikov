@@ -39,7 +39,7 @@
   }
   function prepareImages() {
     var images = document.getElementsByTagName("img");
-    for (var i = 0; i < images.length; i++) addImageFallback(images[i]);
+    for (var i = 0; i < images.length; i++) { if (legacyAndroid) images[i].removeAttribute("loading"); addImageFallback(images[i]); if (images[i].complete && typeof images[i].naturalWidth === "number" && images[i].naturalWidth === 0) images[i].onerror(); }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", prepareImages);
   else prepareImages();
