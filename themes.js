@@ -1,6 +1,6 @@
 (function(){
   var themes=[
-    {id:"parrots",name:"🦜 Попугайчики",cls:""},
+    {id:"parrots",name:"🦜 Попугайчики",cls:"theme-parrots"},
     {id:"grass",name:"🌿 Трава",cls:"theme-grass"},
     {id:"serenity",name:"☁️ Безмятежность",cls:"theme-serenity"},
     {id:"xp",name:"💻 Windows XP",cls:"theme-xp"},
