@@ -84,3 +84,30 @@ a:focus-visible{outline:3px solid #8bb85e;outline-offset:3px;border-radius:8px}
 
 /* Подписи авторов фотографий */
 .image-credit{font-size:.72rem!important;line-height:1.35!important;margin-top:5px!important}.image-credit a{color:#647565;text-decoration:underline}
+
+/* Автоматический облегчённый режим для старых и маломощных устройств */
+.low-power-device body{font-family:Arial,sans-serif;line-height:1.5}
+.low-power-device .site-header{background:#e8f2d9}
+.low-power-device .site-header:after,.low-power-device .hero-art:before,.low-power-device .hero-art:after{display:none}
+.low-power-device .brand-mark,.low-power-device .card,.low-power-device .content-card,.low-power-device .fact-of-day{box-shadow:none}
+.low-power-device .nav{display:block;margin-top:12px}
+.low-power-device .nav a{display:inline-block;margin:3px 4px 3px 0;padding:7px 10px;border-radius:7px;background:#fff;border:1px solid #cbdcbd}
+.low-power-device .hero{display:block;padding:24px 0}
+.low-power-device .hero-art{display:none}
+.low-power-device .grid,.low-power-device .species-list,.low-power-device .fact-list{display:block}
+.low-power-device .card,.low-power-device .species,.low-power-device .fact-item{margin:10px 0;box-shadow:none}
+.low-power-device .card img{height:auto;max-height:150px;object-fit:cover}
+.low-power-device .species{display:block}
+.low-power-device .species img{float:left;margin:0 10px 8px 0;width:76px;height:76px}
+.low-power-device .species:after{content:"";display:block;clear:both}
+.low-power-device .button{box-shadow:none}
+.low-power-device *, .low-power-device *:before, .low-power-device *:after{transition:none!important;animation:none!important}
+.enhanced-device .nav a{transition:background-color .18s ease,color .18s ease}
+.enhanced-device .card{transition:transform .2s,box-shadow .2s}
+@media(max-width:640px){.low-power-device .nav{display:block}.low-power-device .nav a{min-height:0;white-space:normal}.low-power-device .fact-of-day{display:block}.low-power-device .fact-of-day-icon{display:none}}
+/* Запасной макет для браузеров без CSS Grid */
+@supports not (display:grid){
+  .grid,.species-list,.fact-list{display:block}
+  .card,.species,.fact-item{margin:12px 0}
+  .hero{display:block}
+}
