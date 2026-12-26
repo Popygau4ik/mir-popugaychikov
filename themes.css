@@ -38,3 +38,47 @@ body.theme-98 footer{background:#c0c0c0;border-top:2px outset #fff}
 .theme-98 .theme-picker-toggle{border:2px outset #fff;border-radius:0;background:#d4d0c8;color:#000080;box-shadow:none}
 .theme-98 .theme-picker-panel{border:2px outset #fff;border-radius:0;background:#d4d0c8;box-shadow:none}
 @media(max-width:560px){.theme-picker{right:9px;top:9px;bottom:auto}.theme-picker-toggle{padding:10px 13px}.theme-picker-panel{width:210px}}
+
+/* Ещё десять цветовых оформлений */
+body.theme-ocean{--bg:#e7f4f8;--paper:#fbfeff;--ink:#183744;--muted:#52717c;--green:#167c91;--deep:#07566b;--lime:#bfe8ed;--line:#c2e0e7;--gold:#f2d48b;--shadow:0 10px 28px #174e5b18}
+body.theme-ocean .site-header{background:linear-gradient(125deg,#a9dce7,#e5f5f6 60%,#c5e8ee)}
+body.theme-ocean .hero-art{background:linear-gradient(145deg,#8fd0df,#d8f0f2 65%,#f2e7c5)}
+body.theme-sunset{--bg:#fff0e8;--paper:#fffaf6;--ink:#59352e;--muted:#89645b;--green:#c65c45;--deep:#913e36;--lime:#f8d3b7;--line:#f0cdbd;--gold:#f4c66f;--shadow:0 10px 28px #7b3b2818}
+body.theme-sunset .site-header{background:linear-gradient(125deg,#f8bd9e,#ffe5c9 60%,#f5c5b9)}
+body.theme-sunset .hero-art{background:linear-gradient(145deg,#f3a88d,#f9d8b4 65%,#fff0c9)}
+body.theme-lavender{--bg:#f1edf9;--paper:#fffaff;--ink:#382d50;--muted:#716487;--green:#8062aa;--deep:#5b4386;--lime:#e5d8f5;--line:#ded1ee;--gold:#ead49a;--shadow:0 10px 28px #4c386b18}
+body.theme-lavender .site-header{background:linear-gradient(125deg,#d7c5ef,#f1eafa 60%,#e6dff6)}
+body.theme-lavender .hero-art{background:linear-gradient(145deg,#cbb4e9,#eee5f7 65%,#f7e9dc)}
+body.theme-cherry{--bg:#f9e9ed;--paper:#fff9fa;--ink:#492630;--muted:#805866;--green:#a63d5b;--deep:#76263f;--lime:#f1cbd6;--line:#ebc4d0;--gold:#f0d08a;--shadow:0 10px 28px #6d263c18}
+body.theme-cherry .site-header{background:linear-gradient(125deg,#e9aebe,#f8e2e8 60%,#f3cbd3)}
+body.theme-cherry .hero-art{background:linear-gradient(145deg,#e89bb2,#f6dce3 65%,#f8edcf)}
+body.theme-midnight{--bg:#171d31;--paper:#242d47;--ink:#edf1ff;--muted:#b6c1df;--green:#9bb8ff;--deep:#d2ddff;--lime:#344565;--line:#465574;--gold:#e8c77e;--shadow:0 12px 30px #0005}
+body.theme-midnight .site-header{background:linear-gradient(125deg,#26375d,#18233e 65%,#343052)}
+body.theme-midnight .brand,.theme-midnight .brand-name,.theme-midnight .brand-tag{color:#f3f5ff}
+body.theme-midnight .nav a{background:#303d5c;border-color:#52658c;color:#edf1ff}
+body.theme-midnight .nav a:hover,body.theme-midnight .nav a[aria-current=page]{background:#718bd0;color:#101a31}
+body.theme-midnight .hero-art{background:linear-gradient(145deg,#344b78,#34345b 65%,#655078)}
+body.theme-midnight .feature,body.theme-midnight .fact-of-day{background:#293650;border-color:#465574}
+body.theme-midnight .card,body.theme-midnight .content-card,body.theme-midnight .species,body.theme-midnight .fact-item{background:var(--paper);border-color:var(--line)}
+body.theme-midnight .section h2,body.theme-midnight .page-title,body.theme-midnight .hero h1,body.theme-midnight .card h3,body.theme-midnight .content-card h2{color:#d2ddff}
+body.theme-midnight footer{background:#202941;color:#c2cbe0}
+body.theme-desert{--bg:#f7f0df;--paper:#fffaf0;--ink:#493b2b;--muted:#81715b;--green:#a36b32;--deep:#795025;--lime:#f0dfb7;--line:#e8d7b5;--gold:#d8ae5e;--shadow:0 10px 28px #63451b18}
+body.theme-desert .site-header{background:linear-gradient(125deg,#e8c98e,#f7edcf 60%,#e8d8ae)}
+body.theme-desert .hero-art{background:linear-gradient(145deg,#d9b477,#f1e2bd 65%,#f7e9ca)}
+body.theme-mint{--bg:#e9f7f2;--paper:#fbfffd;--ink:#23443b;--muted:#5c7c70;--green:#398b73;--deep:#216b56;--lime:#c8ecdd;--line:#c6e5d8;--gold:#e8d28a;--shadow:0 10px 28px #285c4918}
+body.theme-mint .site-header{background:linear-gradient(125deg,#b7e5d2,#e6f6ed 60%,#ccebdd)}
+body.theme-mint .hero-art{background:linear-gradient(145deg,#9ed9c2,#e0f3e8 65%,#f4edc8)}
+body.theme-sakura{--bg:#fff0f4;--paper:#fffafd;--ink:#513944;--muted:#896c79;--green:#c36d91;--deep:#914b70;--lime:#f8dce8;--line:#f0d0dd;--gold:#efd59c;--shadow:0 10px 28px #713c5518}
+body.theme-sakura .site-header{background:linear-gradient(125deg,#f6c9da,#fff0f4 60%,#f5dce9)}
+body.theme-sakura .hero-art{background:linear-gradient(145deg,#f0bfd4,#f9e8ef 65%,#f8edda)}
+body.theme-graphite{--bg:#e9ebee;--paper:#fff;--ink:#252a31;--muted:#626b75;--green:#586574;--deep:#343e49;--lime:#d9dee4;--line:#cbd1d8;--gold:#d6bd7c;--shadow:0 8px 22px #20283016}
+body.theme-graphite .site-header{background:linear-gradient(125deg,#c9d0d8,#eef0f2 60%,#d8dde2)}
+body.theme-graphite .hero-art{background:linear-gradient(145deg,#aeb9c4,#e2e6e9 65%,#eee4d2)}
+body.theme-aurora{--bg:#eaf3f2;--paper:#fbfffd;--ink:#233c49;--muted:#5b7478;--green:#287f83;--deep:#205c70;--lime:#c7e9d9;--line:#c7e0dd;--gold:#ebd58b;--shadow:0 10px 28px #1b555018}
+body.theme-aurora .site-header{background:linear-gradient(120deg,#9bd5c4,#c8dff0 48%,#d9c7ec)}
+body.theme-aurora .hero-art{background:linear-gradient(145deg,#8fd3bd,#c4dff0 55%,#d8c7eb)}
+body.theme-ocean .button,body.theme-sunset .button,body.theme-lavender .button,body.theme-cherry .button,body.theme-desert .button,body.theme-mint .button,body.theme-sakura .button,body.theme-graphite .button,body.theme-aurora .button{background:var(--deep);color:#fff}
+body.theme-midnight .button{background:#718bd0;color:#101a31}
+body.theme-ocean footer,body.theme-sunset footer,body.theme-lavender footer,body.theme-cherry footer,body.theme-desert footer,body.theme-mint footer,body.theme-sakura footer,body.theme-graphite footer,body.theme-aurora footer{background:var(--lime);color:var(--muted)}
+body.theme-ocean .brand,body.theme-sunset .brand,body.theme-lavender .brand,body.theme-cherry .brand,body.theme-desert .brand,body.theme-mint .brand,body.theme-sakura .brand,body.theme-graphite .brand,body.theme-aurora .brand{color:var(--deep)}
+body.theme-ocean .nav a,body.theme-sunset .nav a,body.theme-lavender .nav a,body.theme-cherry .nav a,body.theme-desert .nav a,body.theme-mint .nav a,body.theme-sakura .nav a,body.theme-graphite .nav a,body.theme-aurora .nav a{color:var(--deep);border-color:var(--line)}
