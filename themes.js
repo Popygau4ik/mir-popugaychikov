@@ -70,6 +70,18 @@
     var select=document.getElementById("wallpaper-choice");if(select){select.value=selected.id;}
   }
   function options(list,selectedFirst){var out="";for(var i=selectedFirst?1:0;i<list.length;i++){out+='<option value="'+list[i].id+'">'+list[i].name+'</option>';}return out;}
+
+  function addChristmasDecor(){
+    var decor=document.createElement("div");decor.className="christmas-decor";decor.setAttribute("aria-hidden","true");
+    var top=document.createElement("div");top.className="christmas-top-garland";
+    var wire=document.createElement("div");wire.className="christmas-wire";top.appendChild(wire);
+    var colors=["#ff4757","#ffd32a","#2ed573","#1e90ff","#e056fd","#ff9f43"];
+    for(var i=0;i<18;i++){var bulb=document.createElement("span");bulb.className="christmas-bulb";bulb.style.setProperty("--bulb-left",(i*5.55)+"%");bulb.style.setProperty("--bulb-top",(15+Math.sin(i/2)*13)+"px");bulb.style.setProperty("--bulb-color",colors[i%colors.length]);bulb.style.setProperty("--bulb-delay",(-i*.17)+"s");top.appendChild(bulb);}
+    decor.appendChild(top);
+    var ornaments=["🎀","🧦","⭐","🎄","🔔","🎀","🧦","❄️"];
+    for(var side=0;side<2;side++){var rail=document.createElement("div");rail.className="christmas-side "+(side===0?"christmas-side-left":"christmas-side-right");var tinsel=document.createElement("div");tinsel.className="christmas-tinsel";rail.appendChild(tinsel);for(var j=0;j<8;j++){var item=document.createElement("span");item.className="christmas-ornament";item.textContent=ornaments[(j+(side?3:0))%ornaments.length];rail.appendChild(item);}decor.appendChild(rail);}
+    document.body.appendChild(decor);
+  }
   function init(){
     if(!document.body){return;}
     var savedTheme="parrots",savedWallpaper="none";
@@ -83,6 +95,8 @@
     var wrap=document.createElement("div");wrap.className="appearance-picker";
     wrap.innerHTML='<div class="appearance-buttons"><button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><button type="button" class="wallpaper-picker-toggle" aria-expanded="false" aria-controls="wallpaper-picker-panel">🖼️ Обои</button></div><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери тему оформления</label><select id="theme-choice">'+themeOptions+'</select><p class="theme-picker-note">Всего 35 тем. Выбор сохраняется на этом устройстве.</p></div><div class="wallpaper-picker-panel" id="wallpaper-picker-panel"><label for="wallpaper-choice">Фоновые обои сайта</label><select id="wallpaper-choice">'+wallpaperOptions+'</select><p class="theme-picker-note">Обои можно менять независимо от темы.</p></div>';
     document.body.appendChild(wrap);
+    addChristmasDecor();
+
     var buttons=wrap.getElementsByTagName("button"),themeButton=buttons[0],wallButton=buttons[1];
     var themeSelect=document.getElementById("theme-choice"),wallSelect=document.getElementById("wallpaper-choice");
     themeButton.onclick=function(){var opened=toggleClass(wrap,"theme-open");removeClass(wrap,"wallpaper-open");themeButton.setAttribute("aria-expanded",opened?"true":"false");wallButton.setAttribute("aria-expanded","false");};
