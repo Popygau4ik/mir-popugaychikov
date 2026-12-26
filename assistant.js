@@ -2,7 +2,7 @@
   const API_BASE = window.PARROT_ASSISTANT_API || "";
   const style = document.createElement("link");
   style.rel = "stylesheet";
-  style.href = "assistant.css";
+  style.href = "assistant.css?v=3";
   document.head.appendChild(style);
 
   const root = document.createElement("div");
@@ -25,7 +25,8 @@
       <p class="pa-note">Не указывай пароли, адреса, номера телефонов и другие личные данные.</p>
     </div>
   </section>`;
-  document.body.appendChild(root);
+  const footer = document.querySelector("footer .wrap") || document.querySelector("footer") || document.body;
+  footer.appendChild(root);
 
   const launch = root.querySelector(".pa-launch");
   const panel = root.querySelector(".pa-panel");
