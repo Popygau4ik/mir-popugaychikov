@@ -1,25 +1,32 @@
 (function(){
   var themes=[
-    {id:"parrots",name:"🦜 Попугайчики"},
-    {id:"grass",name:"🌿 Трава"},
-    {id:"serenity",name:"☁️ Безмятежность"},
-    {id:"xp",name:"💻 Windows XP"},
-    {id:"98",name:"🖥️ Windows 98"}
+    {id:"parrots",name:"🦜 Попугайчики",cls:""},
+    {id:"grass",name:"🌿 Трава",cls:"theme-grass"},
+    {id:"serenity",name:"☁️ Безмятежность",cls:"theme-serenity"},
+    {id:"xp",name:"💻 Windows XP",cls:"theme-xp"},
+    {id:"98",name:"🖥️ Windows 98",cls:"theme-98"},
+    {id:"ocean",name:"🌊 Океан",cls:"theme-ocean"},
+    {id:"sunset",name:"🌅 Закат",cls:"theme-sunset"},
+    {id:"lavender",name:"💜 Лаванда",cls:"theme-lavender"},
+    {id:"cherry",name:"🍒 Вишня",cls:"theme-cherry"},
+    {id:"midnight",name:"🌌 Полночь",cls:"theme-midnight"},
+    {id:"desert",name:"🏜️ Пустыня",cls:"theme-desert"},
+    {id:"mint",name:"🍃 Мята",cls:"theme-mint"},
+    {id:"sakura",name:"🌸 Сакура",cls:"theme-sakura"},
+    {id:"graphite",name:"🩶 Графит",cls:"theme-graphite"},
+    {id:"aurora",name:"✨ Северное сияние",cls:"theme-aurora"}
   ];
-  var classNames=["theme-grass","theme-serenity","theme-xp","theme-98"];
-  function applyTheme(id){
-    var body=document.body;
-    for(var i=0;i<classNames.length;i++){body.classList.remove(classNames[i]);}
-    if(id!=="parrots" && classNames[themesIndex(id)]){
-      body.classList.add(classNames[themesIndex(id)]);
-    }
-    try{localStorage.setItem("parrot-site-theme",id);}catch(e){}
-    var select=document.getElementById("theme-choice");
-    if(select){select.value=id;}
+  function findTheme(id){
+    for(var i=0;i<themes.length;i++){if(themes[i].id===id){return themes[i];}}
+    return themes[0];
   }
-  function themesIndex(id){
-    for(var i=0;i<themes.length;i++){if(themes[i].id===id){return i-1;}}
-    return -1;
+  function applyTheme(id){
+    var selected=findTheme(id),body=document.body;
+    for(var i=0;i<themes.length;i++){if(themes[i].cls){body.classList.remove(themes[i].cls);}}
+    if(selected.cls){body.classList.add(selected.cls);}
+    try{localStorage.setItem("parrot-site-theme",selected.id);}catch(e){}
+    var select=document.getElementById("theme-choice");
+    if(select){select.value=selected.id;}
   }
   function init(){
     if(!document.body){return;}
@@ -28,9 +35,13 @@
     var valid=false;
     for(var i=0;i<themes.length;i++){if(themes[i].id===saved){valid=true;}}
     if(!valid){saved="parrots";}
+    var options="";
+    for(var j=1;j<themes.length;j++){
+      options+='<option value="'+themes[j].id+'">'+themes[j].name+'</option>';
+    }
     var wrap=document.createElement("div");
     wrap.className="theme-picker";
-    wrap.innerHTML='<button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Основная тема и дополнительные темы</label><select id="theme-choice"><optgroup label="Основная тема"><option value="parrots">🦜 Попугайчики</option></optgroup><optgroup label="Дополнительные темы"><option value="grass">🌿 Трава</option><option value="serenity">☁️ Безмятежность</option><option value="xp">💻 Windows XP</option><option value="98">🖥️ Windows 98</option></optgroup></select><p class="theme-picker-note">Выбор сохраняется на этом устройстве.</p></div>';
+    wrap.innerHTML='<button type="button" class="theme-picker-toggle" aria-expanded="false" aria-controls="theme-picker-panel">🎨 Темы</button><div class="theme-picker-panel" id="theme-picker-panel"><label for="theme-choice">Выбери оформление сайта</label><select id="theme-choice"><optgroup label="Основная тема"><option value="parrots">🦜 Попугайчики</option></optgroup><optgroup label="Дополнительные темы">'+options+'</optgroup></select><p class="theme-picker-note">Выбор сохраняется на этом устройстве.</p></div>';
     document.body.appendChild(wrap);
     var toggle=wrap.getElementsByTagName("button")[0];
     var select=document.getElementById("theme-choice");
