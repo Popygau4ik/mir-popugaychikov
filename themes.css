@@ -309,3 +309,12 @@ body.wallpaper-christmas-tree{background-color:#eaf2e6;background-image:repeatin
 body.wallpaper-ornaments{background-color:#f7edf0;background-image:radial-gradient(circle at 18px 18px,#bd3449 0 7px,transparent 8px),radial-gradient(circle at 18px 18px,#d6ad50 0 3px,transparent 4px),radial-gradient(circle at 48px 48px,#2f8054 0 7px,transparent 8px),linear-gradient(135deg,#fff5f2,#f5e8ec);background-size:72px 72px,72px 72px,72px 72px,100% 100%}
 body.wallpaper-gingerbread{background-color:#f7eee2;background-image:radial-gradient(circle at 14px 14px,#a96e3d30 0 3px,transparent 4px),radial-gradient(circle at 42px 42px,#e0bd86 0 2px,transparent 3px),linear-gradient(135deg,#f7eee2,#f0dfc9);background-size:56px 56px,56px 56px,100% 100%}
 body.wallpaper-lights{background-color:#17233d;background-image:radial-gradient(ellipse at 8% 15%,#ffdc6c 0 4px,transparent 11px),radial-gradient(ellipse at 28% 20%,#ff6877 0 4px,transparent 11px),radial-gradient(ellipse at 48% 13%,#70e0a1 0 4px,transparent 11px),radial-gradient(ellipse at 68% 21%,#73c8ff 0 4px,transparent 11px),radial-gradient(ellipse at 88% 14%,#d68cff 0 4px,transparent 11px),linear-gradient(145deg,#17233d,#384363);background-size:100% 100%}
+
+/* Контрастная подпись активной вкладки при любой цветовой теме */
+body .nav a[aria-current="page"],
+body .nav a[aria-current="page"]:hover{
+  background:var(--deep);
+  color:#fff !important;
+  border-color:var(--deep);
+  opacity:1;
+}
